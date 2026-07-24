@@ -1,6 +1,6 @@
 # Geo-Location API Demo
 
-A simple Flask API to demonstrate Geo-Location features.
+A simple Flask API to demonstrate Geo-Location features with AGY.
 
 ## Setup
 
